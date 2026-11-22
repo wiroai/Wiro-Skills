@@ -120,7 +120,7 @@ CI fails when the skills here differ from those sources.
 | `wiro-ai` | [Wiro-Plugin](https://github.com/wiroai/Wiro-Plugin) | Wiro AI from code: find a model, check its price, run it, get the result and call LLMs |
 | `wiro-media-assets` | [Wiro-Plugin](https://github.com/wiroai/Wiro-Plugin) | Images, social cards, icons, short videos, voice-overs and 3D models for a project, placed where its framework expects them |
 | `wiro-workflows` | [Wiro-Plugin](https://github.com/wiroai/Wiro-Plugin) | Workflows: design, save, run, test and repair them |
-| `wiro-agents` | [Wiro-Plugin](https://github.com/wiroai/Wiro-Plugin) | Wiro AI agents: plans and prices, deploying, messages and scheduled tasks |
+| `wiro-agents` | [Wiro-Plugin](https://github.com/wiroai/Wiro-Plugin) | Wiro AI agents: plans and prices, deploying, connectors to outside services, messages and scheduled tasks |
 | `wiro-realtime-voice` | [Wiro-Plugin](https://github.com/wiroai/Wiro-Plugin) | Live voice conversation, streaming text to speech and speech to text |
 | `wiro-llm` | [Wiro-LLM](https://github.com/wiroai/Wiro-LLM) | The Wiro LLM gateway with OpenAI- and Anthropic-compatible APIs |
 | `wiro-flutter` | [Dart-QuickStart](https://github.com/wiroai/Dart-QuickStart) | Flutter and Dart apps on the Wiro AI SDK |
