@@ -84,7 +84,7 @@ The [Wiro AI plugin](https://github.com/wiroai/Wiro-Plugin) adds the server for 
 ## How they work
 
 - The skill searches the catalog and reads the model's inputs and price first. These calls are free.
-- Before a paid run, it writes one line with the model, the settings that change the price and the expected cost, and names one or two alternatives. It goes ahead when you asked for exactly that and the estimate is 1 USD or less. Otherwise it asks first.
+- Before a paid run, it writes one line with the model, the settings that change the price and the expected cost, and names one or two alternatives. Then it waits for your yes. For several runs it shows the list or the total once, and one yes covers exactly that batch.
 - It waits for the task to finish, shows images inline when it can, gives a link to every file and reports the cost.
 - It saves files into your project only when you ask, and never overwrites a file that is already there.
 
